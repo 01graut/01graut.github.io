@@ -11,14 +11,14 @@ section:
 designation: Technology Specialist
 # your company information
 company:
-  name: Mount Sinai Hospital
+  name: Mount Sinai Health System
   url: "https://www.mountsinai.org"
 
 # your resume. this file path should be relative to you "static" directory
 # resume: "files/resume.pdf"
 
 # a summary about you
-summary: "Ganesh Raut is a Senior Machine Learning Engineer with over 14+ years of experience, specializing in machine learning, artificial intelligence, and natural language processing. His expertise extends to cloud development and the productionization of ML and AI applications. Ganesh focuses on leveraging advanced technologies to drive innovation and enhance efficiency in projects."
+summary: "Ganesh Raut is a Lead Machine Learning Engineer with over 15 years of experience applying machine learning and artificial intelligence to healthcare. His work focuses on building and operationalizing clinically relevant AI systems, including natural language processing and cloud-based architectures, with an emphasis on reliability, explainability, and real-world deployment. He leverages advanced analytics to support clinical decision-making, improve operational efficiency, and translate research into scalable healthcare solutions."
 
 # your social links
 # give as many as you want. use font-awesome for the icons.
@@ -68,7 +68,7 @@ badges:
 
 - type: soft-skill-indicator
   name: Azure
-  percentage: 90
+  percentage: 95
   color: blue
 
 - type: soft-skill-indicator
@@ -78,7 +78,7 @@ badges:
 
 - type: soft-skill-indicator
   name: Leadership
-  percentage: 85
+  percentage: 95
   color: orange
 
 # you can also provide color code instead of the color name
